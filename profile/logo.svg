@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="fire" x2="0" y2="1">
+      <stop stop-color="#ffe48c"/><stop offset="1" stop-color="#ff664c"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#171834"/>
+  <path fill="url(#fire)" d="M66 12C73 37 39 42 46 66C50 80 63 83 63 83C52 65 78 57 77 41C98 61 84 78 66 84C113 80 86 33 66 12Z"/>
+  <path d="M21 55L40 64L48 79L64 88L80 79L88 64L107 55L87 91L64 104L41 91Z" fill="#f3f1ff"/>
+  <path d="M29 85L40 97L64 110L88 97L99 85L91 101L64 116L37 101Z" fill="#9886ff"/>
+</svg>
